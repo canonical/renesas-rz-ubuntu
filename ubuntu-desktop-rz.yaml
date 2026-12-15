@@ -45,6 +45,8 @@ customization:
     - name: firefox
       channel: stable/ubuntu-24.04
     - name: snapd
+    - name: snapd-desktop-integration
+      channel: stable/ubuntu-24.04
   extra-packages:
     # FIXME using extra-packages as a workaround for missing bits to make the
     # system bootable that should be pulled by seeds or metapackages
